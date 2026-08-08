@@ -17,14 +17,14 @@ external data this analysis does not have.*
 
 ## 1. Size & composition (SLOC counter)
 
-Tracked files: 7 · Code SLOC: **1,485** · All lines incl. docs/config: 1,602
+Tracked files: 7 · Code SLOC: **1,485** · All lines incl. docs/config: 1,604
 (counted with cloc over git-tracked files; vendored, generated, lockfile, and minified content excluded)
 
 | Language | SLOC |
 |---|---|
 | HTML | 1,374 |
 | Python | 111 |
-| Markdown | 85 |
+| Markdown | 87 |
 | YAML | 32 |
 
 ## 2. Effort & cost estimation (COCOMO II, SLOC costing)
