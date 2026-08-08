@@ -12,8 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check index.html exists
-        run: test -f index.html && echo "index.html found" || echo "No index.html"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate HTML structure, links, and secrets
+        run: python3 tests/validate_site.py .
 
   deploy-pages:
     name: Deploy to Cloudflare Pages
